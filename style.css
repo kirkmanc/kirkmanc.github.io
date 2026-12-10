@@ -431,7 +431,7 @@ main{ margin-left: var(--gauge-w); }
   object-fit: cover;
   object-position: bottom;
   opacity: .9;
-  filter: brightness(.2);
+  filter: brightness(.35);
   pointer-events: none;
   z-index: 1;
 }
